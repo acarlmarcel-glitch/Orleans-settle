@@ -1,0 +1,170 @@
+id,category,priority,when,qty,unit_cost,recurring,name,notes
+H01,HOUSE,P1,ARRIVAL,1,0,once,Define must-haves and walk-away limits,3 bedrooms; 2 baths; basement; near school and bus; maximum rent
+H02,HOUSE,P1,ARRIVAL,3,0,once,View and score at least 3 homes,Use the Homes comparison tool
+H03,HOUSE,P1,ARRIVAL,1,0,once,Verify the listing and the landlord are real,Never send money before seeing the home in person
+H04,HOUSE,P1,ARRIVAL,1,0,once,Prepare rental application package,ID; PR documents; employment letter; recent pay proof; references
+H05,HOUSE,P1,ARRIVAL,1,0,once,Read the full lease before signing,Check term; rent due date; included services; renewal; subletting
+H06,HOUSE,P1,ARRIVAL,1,2800,monthly,Monthly rent,Placeholder; replace with real rent
+H07,HOUSE,P1,ARRIVAL,1,2800,once,Last month's rent deposit,Landlords may ask for last month's rent only; get a written receipt
+H08,HOUSE,P1,ARRIVAL,1,0,once,Move-in inspection with dated photos,Photograph every room; send to landlord by email
+H09,HOUSE,P1,ARRIVAL,1,0,once,Confirm which appliances are included,Fridge; stove; dishwasher; washer; dryer
+H10,HOUSE,P1,ARRIVAL,1,35,monthly,Tenant insurance,Often required by landlords; get quotes from 3 insurers
+H11,HOUSE,P1,ARRIVAL,1,0,once,Confirm lease start date matches the family's arrival,Target on or before December 24
+H12,HOUSE,P2,WEEK1,1,0,once,Agree who handles snow clearing; lawn and garbage,Write it in the lease or by email
+H13,HOUSE,P2,WEEK1,1,0,once,Get landlord's agreed repairs in writing before move-in,Dated email is enough
+H14,HOUSE,P2,ARRIVAL,1,400,once,Moving and transport of belongings,Truck rental or movers; keep receipts
+H15,HOUSE,P3,WEEK1,1,0,once,Confirm parking spaces and visitor parking,
+H16,HOUSE,P3,WEEK1,2,15,once,Spare keys and fobs,
+U01,UTIL,P1,ARRIVAL,1,160,monthly,Electricity account (Hydro Ottawa),Open account before move-in date
+U02,UTIL,P1,ARRIVAL,1,130,monthly,Natural gas account (Enbridge) if gas heat,Winter bills are higher; confirm heating type
+U03,UTIL,P2,WEEK1,1,70,monthly,Water and sewer (City of Ottawa) if billed to tenant,Confirm with landlord
+U04,UTIL,P1,ARRIVAL,1,80,monthly,Home internet,Book installation early; remote work depends on it
+U05,UTIL,P1,ARRIVAL,1,100,monthly,Mobile plans for two adults,
+U06,UTIL,P3,MONTH1,1,30,monthly,Water heater rental fee if applicable,Ask who pays and the contract end date
+U07,UTIL,P3,WEEK1,1,0,once,Learn garbage; recycling and green bin schedule,City of Ottawa calendar
+A01,APPL,P1,ARRIVAL,1,900,once,Refrigerator (skip if included),Used is fine if clean and cold
+A02,APPL,P1,ARRIVAL,1,700,once,Stove and oven (skip if included),
+A03,APPL,P1,ARRIVAL,1,700,once,Washing machine (skip if included),
+A04,APPL,P1,ARRIVAL,1,700,once,Dryer (skip if included),
+A05,APPL,P2,WEEK1,1,120,once,Microwave,
+A06,APPL,P3,MONTH1,1,600,once,Dishwasher (only if not included),
+A07,APPL,P2,WEEK1,1,250,once,Dehumidifier for basement,Helps against damp
+A08,APPL,P3,MONTH1,1,70,once,Humidifier,Dry winter air
+A09,APPL,P2,WEEK1,1,200,once,Vacuum cleaner,
+A10,APPL,P2,ARRIVAL,1,40,once,Electric kettle,
+A11,APPL,P3,MONTH1,1,40,once,Toaster,
+A12,APPL,P3,MONTH1,1,60,once,Coffee maker,
+A13,APPL,P2,ARRIVAL,1,70,once,Rice cooker,
+A14,APPL,P3,MONTH1,1,120,once,Pressure cooker,
+A15,APPL,P3,MONTH1,1,70,once,Blender,
+A16,APPL,P3,MONTH1,1,60,once,Iron and ironing board,
+A17,APPL,P3,MONTH1,1,60,once,Safe space heater with thermostat,Use only if needed
+A18,APPL,P4,LATER,1,100,once,Air fryer,
+A19,APPL,P4,LATER,1,70,once,Slow cooker,
+F01,FURN,P1,ARRIVAL,1,1100,once,Parents' bed frame and mattress,
+F02,FURN,P1,ARRIVAL,3,450,once,Children's beds and mattresses,Bunk bed can fit two children
+F03,FURN,P1,ARRIVAL,2,35,once,Shoe rack and boot tray for the entry,Winter slush
+F04,FURN,P2,WEEK1,3,250,once,Dresser or storage for bedrooms,
+F05,FURN,P2,WEEK1,1,900,once,Sofa or living room seating,Used is fine
+F06,FURN,P2,WEEK1,1,600,once,Dining table with 5 chairs,
+F07,FURN,P2,WEEK1,3,180,once,Study desks and chairs for homework,
+F08,FURN,P2,ARRIVAL,1,300,once,Window blinds or curtains for privacy,Measure windows first
+F09,FURN,P2,WEEK1,1,50,once,Coat hooks or rack,
+F10,FURN,P3,MONTH1,4,80,once,Nightstands,
+F11,FURN,P3,MONTH1,1,450,once,Television and stand,
+F12,FURN,P3,MONTH1,2,100,once,Bookshelves,
+F13,FURN,P3,MONTH1,1,500,once,Basement family area furniture,
+F14,FURN,P3,MONTH1,1,150,once,Storage bins and shelves,
+F15,FURN,P4,LATER,3,120,once,Area rugs,
+F16,FURN,P4,LATER,2,100,once,Coffee table and side tables,
+F17,FURN,P4,LATER,1,100,once,Wall decor and frames,
+B01,BED,P1,ARRIVAL,10,35,once,Sheet sets (2 per person),
+B02,BED,P1,ARRIVAL,5,70,once,Warm duvets or comforters,Ontario winters are cold
+B03,BED,P1,ARRIVAL,10,15,once,Pillows,
+B04,BED,P1,ARRIVAL,5,30,once,Extra warm blankets,
+B05,BED,P2,WEEK1,5,30,once,Mattress protectors,
+B06,BED,P1,ARRIVAL,10,15,once,Bath towels,
+B07,BED,P2,WEEK1,10,6,once,Hand towels and washcloths,
+B08,BED,P3,MONTH1,3,20,once,Bath mats,
+B09,BED,P1,ARRIVAL,2,25,once,Shower curtain with liner and rings,
+B10,BED,P2,WEEK1,3,15,once,Laundry baskets,
+B11,BED,P2,WEEK1,1,25,once,Kitchen towels and dishcloths,
+K01,KITCH,P1,ARRIVAL,1,180,once,Pots and pans set,
+K02,KITCH,P1,ARRIVAL,2,50,once,Plates; bowls and mugs (set of 6),
+K03,KITCH,P1,ARRIVAL,1,45,once,Cutlery set,
+K04,KITCH,P1,ARRIVAL,1,70,once,Knives and cutting boards,
+K05,KITCH,P1,ARRIVAL,1,35,once,Cooking utensils,
+K06,KITCH,P1,ARRIVAL,2,35,once,Kitchen trash can and recycling bins,
+K07,KITCH,P2,WEEK1,1,45,once,Food storage containers,
+K08,KITCH,P2,WEEK1,1,40,once,Colander; can opener; peeler; grater,
+K09,KITCH,P2,WEEK1,1,30,once,Dish drying rack,
+K10,KITCH,P2,WEEK1,1,70,once,Large cooking pot for family meals,
+K11,KITCH,P3,MONTH1,1,50,once,Baking sheets and pans,
+K12,KITCH,P3,MONTH1,1,35,once,Mixing bowls and measuring set,
+K13,KITCH,P3,MONTH1,1,30,once,Water glasses and pitcher,
+C01,CLEAN,P1,ARRIVAL,1,15,once,Dish soap and sponges,
+C02,CLEAN,P1,ARRIVAL,1,30,once,Laundry detergent and softener,
+C03,CLEAN,P1,ARRIVAL,1,25,once,All-purpose and bathroom cleaner,
+C04,CLEAN,P1,ARRIVAL,2,10,once,Toilet cleaner and brush,
+C05,CLEAN,P1,ARRIVAL,1,25,once,Broom and dustpan,
+C06,CLEAN,P1,ARRIVAL,1,35,once,Mop and bucket,
+C07,CLEAN,P1,ARRIVAL,1,25,once,Trash bags (kitchen and large),
+C08,CLEAN,P1,ARRIVAL,1,45,once,Paper towels and toilet paper in bulk,
+C09,CLEAN,P1,ARRIVAL,1,20,once,Hand soap and sanitizer,
+C10,CLEAN,P2,WEEK1,1,20,once,Disinfectant wipes and gloves,
+C11,CLEAN,P2,ARRIVAL,1,150,once,Move-in deep clean (supplies or hired),
+C12,CLEAN,P3,MONTH1,1,20,once,Glass cleaner and microfiber cloths,
+C13,CLEAN,P3,MONTH1,1,15,once,Dishwasher tablets if applicable,
+P01,BATH,P1,ARRIVAL,1,40,once,Toothbrushes and toothpaste,
+P02,BATH,P1,ARRIVAL,1,40,once,Shampoo; body wash and soap,
+P03,BATH,P1,ARRIVAL,1,35,once,First-aid kit,
+P04,BATH,P1,ARRIVAL,1,25,once,Thermometer,
+P05,BATH,P2,WEEK1,1,60,once,Moisturizer; lip balm and winter skin and hair care,Cold dry air
+P06,BATH,P2,WEEK1,1,40,once,Over-the-counter medicines chosen with a pharmacist,Follow the package label or pharmacist advice
+P07,BATH,P2,WEEK1,1,30,once,Other personal care supplies,
+G01,FOOD,P1,ARRIVAL,1,300,once,First-week grocery shop on arrival,Have food ready the day they land
+G02,FOOD,P1,ARRIVAL,1,150,once,Pantry staples: rice; beans; flour; oil; spices,
+G03,FOOD,P1,ARRIVAL,1,60,once,Breakfast items: cereal; bread; eggs; milk,
+G04,FOOD,P1,ARRIVAL,1,120,once,Proteins: chicken; fish; meat,
+G05,FOOD,P1,ARRIVAL,1,70,once,Fresh produce and fruit,
+G06,FOOD,P1,ARRIVAL,1,1100,monthly,Monthly groceries for 5 people,Adjust after the first month
+G07,FOOD,P2,WEEK1,1,50,once,Frozen vegetables and freezer staples,
+G08,FOOD,P2,WEEK1,1,30,once,Coffee and tea,
+G09,FOOD,P2,WEEK1,1,40,once,School lunch supplies,
+G10,FOOD,P3,MONTH1,1,100,once,Specialty or cultural groceries,
+G11,FOOD,P3,MONTH1,1,40,once,Snacks and juice for the children,
+W01,WINTER,P1,ARRIVAL,3,140,once,Children's winter coats rated for -30C,Check the label; used is fine
+W02,WINTER,P1,ARRIVAL,3,90,once,Children's insulated waterproof boots,
+W03,WINTER,P1,ARRIVAL,3,60,once,Children's snow pants,
+W04,WINTER,P1,ARRIVAL,3,50,once,Children's hats; mittens and neck warmers,
+W05,WINTER,P1,ARRIVAL,2,220,once,Adult winter coats,
+W06,WINTER,P1,ARRIVAL,2,130,once,Adult winter boots,
+W07,WINTER,P1,ARRIVAL,2,60,once,Adult hats; gloves and scarves,
+W08,WINTER,P1,ARRIVAL,1,35,once,Snow shovel,
+W09,WINTER,P1,ARRIVAL,1,25,once,Ice melt or salt,
+W10,WINTER,P2,WEEK1,5,35,once,Thermal base layers,
+W11,WINTER,P2,WEEK1,5,20,once,Warm socks (packs),
+W12,WINTER,P2,WEEK1,1,20,once,Car ice scraper and snow brush,Only if buying a car
+W13,WINTER,P3,MONTH1,5,15,once,Indoor slippers,
+W14,WINTER,P4,LATER,1,40,once,Boot dryer,
+S01,SCHOOL,P1,ARRIVAL,1,0,once,Complete school registration paperwork,Catholic French school; keep copies
+S02,SCHOOL,P1,ARRIVAL,1,0,once,Gather immunization and school records,Ask Ottawa Public Health if anything is missing
+S03,SCHOOL,P1,WEEK1,3,90,once,Uniforms if the school requires them,Confirm with the school first
+S04,SCHOOL,P1,WEEK1,3,50,once,Backpacks,
+S05,SCHOOL,P1,WEEK1,3,60,once,School supplies from the school's list,
+S06,SCHOOL,P2,WEEK1,3,35,once,Indoor shoes for school,
+S07,SCHOOL,P2,WEEK1,3,30,once,Lunch boxes and water bottles,
+S08,SCHOOL,P2,WEEK1,1,0,once,Arrange school bus or transit for each child,
+S09,SCHOOL,P3,MONTH1,3,40,once,Gym clothes,
+S10,SCHOOL,P3,MONTH1,1,30,once,Calculator and geometry set for the oldest child,
+S11,SCHOOL,P3,MONTH1,1,400,once,Laptop or tablet for homework,
+T01,TECH,P1,ARRIVAL,1,600,once,Home office setup for remote work (desk; chair; monitor; headset),
+T02,TECH,P2,WEEK1,1,150,once,Wi-Fi router or mesh if needed,
+T03,TECH,P2,WEEK1,4,20,once,Power bars and surge protectors,
+T04,TECH,P2,WEEK1,1,20,monthly,Backup internet (phone hotspot data),Protects remote work if home internet fails
+T05,TECH,P3,MONTH1,1,60,once,Chargers and cables,
+T06,TECH,P3,MONTH1,1,120,once,Printer or scanner for paperwork,
+T07,TECH,P4,LATER,1,60,once,Streaming device for the TV,
+X01,SAFE,P1,ARRIVAL,1,0,once,Test smoke and carbon monoxide alarms,Landlord must provide working alarms
+X02,SAFE,P2,WEEK1,1,45,once,Fire extinguisher,
+X03,SAFE,P2,WEEK1,1,30,once,Flashlights and spare batteries,
+X04,SAFE,P2,WEEK1,1,0,once,Check basement for moisture or flood risk,
+X05,SAFE,P3,MONTH1,1,80,once,Winter emergency kit: water; food; blankets; power bank,
+X06,SAFE,P3,MONTH1,1,40,once,Draft stoppers and window insulation film,
+X07,SAFE,P4,LATER,3,8,once,Night lights,
+R01,TRANS,P1,ARRIVAL,1,0,once,Decide the car plan: rent; lease; buy used or new,Compare total monthly cost before choosing
+R02,TRANS,P1,WEEK1,1,0,once,Get car insurance quotes from 3 insurers,Use real driving records
+R03,TRANS,P1,WEEK1,1,800,once,Winter tires if buying a car,
+R04,TRANS,P2,WEEK1,1,0,once,Exchange the US driver's licence,Check the fee and time limit with DriveTest
+R05,TRANS,P2,WEEK1,1,0,once,Check booster seat rules for each child,Use the Ontario rules by age; weight and height
+R06,TRANS,P3,MONTH1,1,0,once,Get Presto cards and learn OC Transpo,
+R07,TRANS,P3,LATER,1,0,once,Vehicle purchase (enter real price if buying),
+D01,ADMIN,P1,ARRIVAL,1,0,once,Apply for OHIP for each family member,In person; original documents
+D02,ADMIN,P1,ARRIVAL,1,0,once,Open family bank accounts,
+D03,ADMIN,P1,ARRIVAL,1,0,once,Keep originals in one folder; scan every document,
+D04,ADMIN,P1,WEEK1,1,0,once,Update address with IRCC; bank; employer and CRA,
+D05,ADMIN,P2,WEEK1,1,0,once,Register with a family doctor,
+D06,ADMIN,P2,MONTH1,1,0,once,Apply for the Canada Child Benefit,
+D07,ADMIN,P3,MONTH1,1,0,once,Find a dentist and book eye exams,
+D08,ADMIN,P3,MONTH1,1,0,once,Enrol in free newcomer language classes,
+D09,ADMIN,P3,MONTH1,1,0,once,Set up mail forwarding,
